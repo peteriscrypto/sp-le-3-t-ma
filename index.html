@@ -22,10 +22,10 @@ img { max-width: 100%; height: auto; }
 <body>
 <!-- Antropocēns -->
 <h1>Coin Hunter</h1>
-<p id="noteikumi">Atrodi Senās zvaigznes relikviju ne vairāk kā 4 gājienos. Punkti: 1. gājienā 45, 2. gājienā 35, 3. gājienā 25, 4. gājienā 15.</p>
+<p id="noteikumi">Atrodi slēpto monētu ne vairāk kā 4 gājienos. Punkti: 1. gājienā 45, 2. gājienā 35, 3. gājienā 25, 4. gājienā 15.</p>
 <div class="panelis">
-  <label for="vards">Relikviju meklētāja vārds</label>
-  <input id="vards" value="Zvaigžņotais ceļotājs">
+  <label for="vards">Monētu mednieka vārds</label>
+  <input id="vards" value="Mednieks">
 
   <div id="pogas"></div>
 
@@ -38,8 +38,8 @@ img { max-width: 100%; height: auto; }
 <script>
 /* Antropocēns */
 // === 1. UZDEVUMS — MAINI ŠEIT: 5 savas vietas, mērķa vieta un gājienu limits ===
-const vietas = ["Zvaigžņu observatorija", "Miglā klātā ala", "Debesu pils", "Kristāla mežs", "Senā ostas drupas"];
-const dargumuVieta = "Kristāla mežs";
+const vietas = ["Vecā banka", "Džungļu templis", "Tirgus laukums", "Aizliegtais mežs", "Senā pils"];
+const dargumuVieta = "Vecā banka";
 const gajienuLimits = 4;
 
 // === SPĒLES STĀVOKĻA ATMIŅA ===
@@ -76,14 +76,14 @@ function izveleties(vieta) {
   // === 2. UZDEVUMS — MAINI ŠEIT: punktu formula un trīs iznākumu paziņojumi ===
   if (vieta === dargumuVieta) {
     punkti = atlikusie * 10 + 15;
-    zina = "Uzvara! " + speletajs + " atrada Senās zvaigznes relikviju vietā " + vieta + "!";
+    zina = "Uzvara! " + speletajs + " atrada monētu vietā " + vieta + "!";
     beigas = true;
   } else if (gajieni >= gajienuLimits) {
     punkti = 0;
-    zina = "Spēle galā, " + speletajs + "! Četri gājieni izsmelti, relikvija palika slēpta.";
+    zina = "Spēle galā, " + speletajs + "! Četri gājieni izsmelti, monēta palika slēpta.";
     beigas = true;
   } else {
-    zina = "Relikvijas šeit (" + vieta + ") nav. Atlika " + atlikusie + " gājieni.";
+    zina = "Monētas šeit (" + vieta + ") nav. Atlika " + atlikusie + " gājieni.";
   }
 
   document.getElementById("atbilde").textContent = zina;

@@ -2,7 +2,7 @@
 
 <!-- Antropocēns -->
 
-Spēles mērķis ir atrast Senās zvaigznes relikviju ne vairāk kā 4 gājienos.
+Spēles mērķis ir atrast slēpto monētu ne vairāk kā 4 gājienos.
 
 ## Noteikumi
 
