@@ -1,4 +1,4 @@
-# Astrālais relikviju meklējums
+# Coin Hunter
 
 <!-- Antropocēns -->
 
