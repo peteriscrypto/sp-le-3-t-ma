@@ -23,3 +23,7 @@ Atver `index.html` pārlūkā vai izmanto vietējo serveri:
 ```text
 python -m http.server 8000
 ```
+
+## Pārbaude
+
+Spēle tiek pārbaudīta uzvaras, nepareizas vietas, gājienu limita un spēles bloķēšanas scenārijos.
